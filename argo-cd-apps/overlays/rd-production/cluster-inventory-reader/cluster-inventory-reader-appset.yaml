@@ -33,6 +33,8 @@ spec:
                 - kflux-ocp-p01
                 - kflux-osp-p01
                 - kflux-rhel-p01
+                - stone-prod-p02
+                - stone-prd-rh01
   template:
     metadata:
       name: cluster-inventory-reader-{{nameNormalized}}
