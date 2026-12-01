@@ -35,6 +35,7 @@ spec:
                 - kflux-rhel-p01
                 - stone-prod-p02
                 - stone-prd-rh01
+                - kflux-prd-rh02
   template:
     metadata:
       name: cluster-inventory-reader-{{nameNormalized}}
